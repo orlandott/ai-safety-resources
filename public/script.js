@@ -207,6 +207,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "House of Suns",
     "Rose/House",
     "I Am Pilgrim",
+    "Red Heart",
     "Infinity Gate",
     "Hyperion",
     "Logic Beach",

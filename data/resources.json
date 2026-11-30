@@ -1,5 +1,5 @@
 {
-  "count": 355,
+  "count": 358,
   "generatedFrom": "public/resources.js",
   "tracks": [
     {
@@ -12,7 +12,7 @@
       "key": "fiction_books",
       "label": "Fiction Books",
       "slug": "fiction-books",
-      "count": 59
+      "count": 60
     },
     {
       "key": "academic_papers",
@@ -48,13 +48,13 @@
       "key": "podcasts",
       "label": "Podcasts",
       "slug": "podcasts",
-      "count": 16
+      "count": 17
     },
     {
       "key": "websites",
       "label": "Websites",
       "slug": "websites",
-      "count": 35
+      "count": 36
     },
     {
       "key": "youtube",
@@ -3037,6 +3037,23 @@
       "timeLabel": "~18 hr read"
     },
     {
+      "Name": "Red Heart",
+      "Author": "Max Harms",
+      "Link": "https://www.goodreads.com/search?q=Red+Heart+Max+Harms",
+      "page_count": 356,
+      "Category": "books",
+      "goodreads": "4.36",
+      "Year": 2025,
+      "Summary": "MIRI researcher Max Harms sets a spy thriller inside a secret Chinese government project building a corrigible AGI, dramatizing what it would actually take for a superhuman system to stay open to correction — and how fragile that property is when multiple principals and geopolitics pull on it.",
+      "track": "fiction_books",
+      "trackLabel": "Fiction Books",
+      "tags": [
+        "fiction"
+      ],
+      "level": "Beginner",
+      "timeLabel": "~11 hr read"
+    },
+    {
       "Name": "Metropolis",
       "Author": "Fritz Lang",
       "Link": "https://www.imdb.com/title/tt0017136/",
@@ -5069,6 +5086,27 @@
       "timeLabel": "~1.5 hr per episode"
     },
     {
+      "Name": "ProHuman: Governing the Global AI Revolution",
+      "Author": "Foreign Policy & Future of Life Institute",
+      "Link": "https://foreignpolicy.com/podcasts/prohuman-podcast",
+      "Category": "podcasts",
+      "Year": 2026,
+      "Minutes": 35,
+      "MinutesPer": "episode",
+      "Level": "Beginner",
+      "Summary": "Members of The Elders, including Mary Robinson, Juan Manuel Santos, and Helen Clark, put pointed questions to experts such as Stuart Russell and Yoshua Bengio on safety standards, red lines, and international institutions for governing advanced AI.",
+      "IncludeTopics": [
+        "governance"
+      ],
+      "track": "podcasts",
+      "trackLabel": "Podcasts",
+      "tags": [
+        "governance"
+      ],
+      "level": "Beginner",
+      "timeLabel": "~35 min per episode"
+    },
+    {
       "Name": "Situational Awareness",
       "Link": "https://situational-awareness.ai/",
       "Author": "Leopold Aschenbrenner",
@@ -5653,6 +5691,20 @@
       ],
       "level": "Intermediate",
       "timeLabel": "~2.5 hr read"
+    },
+    {
+      "Name": "Frontier AI Trends Report",
+      "Author": "UK AI Security Institute",
+      "Link": "https://www.aisi.gov.uk/frontier-ai-trends-report",
+      "Category": "websites",
+      "page_count": 54,
+      "Level": "Intermediate",
+      "Summary": "The UK AI Security Institute distills two years of government evaluations of more than thirty frontier models into public trend lines on chemistry, biology, cyber, and autonomy capabilities, giving safety debates a rare state-backed empirical baseline on how fast dangerous capabilities are advancing.",
+      "track": "websites",
+      "trackLabel": "Websites",
+      "tags": [],
+      "level": "Intermediate",
+      "timeLabel": "~1.5 hr read"
     },
     {
       "Name": "Robert Miles AI Safety",
