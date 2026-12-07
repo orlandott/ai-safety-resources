@@ -1,5 +1,5 @@
 {
-  "count": 355,
+  "count": 357,
   "generatedFrom": "public/resources.js",
   "tracks": [
     {
@@ -18,7 +18,7 @@
       "key": "academic_papers",
       "label": "Academic Papers",
       "slug": "academic-papers",
-      "count": 53
+      "count": 54
     },
     {
       "key": "courses",
@@ -54,7 +54,7 @@
       "key": "websites",
       "label": "Websites",
       "slug": "websites",
-      "count": 35
+      "count": 36
     },
     {
       "key": "youtube",
@@ -1058,6 +1058,25 @@
       ],
       "level": "Advanced",
       "timeLabel": "~2 hr read"
+    },
+    {
+      "Name": "Alignment Pretraining: AI Discourse Causes Self-Fulfilling (Mis)alignment",
+      "Author": "Cameron Tice et al.",
+      "Link": "https://arxiv.org/abs/2601.10160",
+      "page_count": 89,
+      "Category": "academic_papers",
+      "Year": 2026,
+      "Summary": "Tice et al. pretrained 6.9B-parameter models on corpora with varying amounts of writing about AI and found that upsampling stories of misaligned AI makes models more misaligned while upsampling aligned examples cut misalignment from 45% to 9%, evidence that what the internet says about AI shapes how future models behave.",
+      "IncludeTopics": [
+        "alignment"
+      ],
+      "track": "academic_papers",
+      "trackLabel": "Academic Papers",
+      "tags": [
+        "alignment"
+      ],
+      "level": "Advanced",
+      "timeLabel": "~2.5 hr read"
     },
     {
       "Name": "AGI Safety Fundamentals",
@@ -5653,6 +5672,25 @@
       ],
       "level": "Intermediate",
       "timeLabel": "~2.5 hr read"
+    },
+    {
+      "Name": "Automated Researchers Can Reliably Mitigate Alignment Failures",
+      "Author": "Anthropic",
+      "Link": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
+      "Category": "websites",
+      "page_count": 4,
+      "Level": "Intermediate",
+      "Summary": "Anthropic let Claude autonomously research and train fixes for ten categories of alignment failure, from sycophancy to deception, and it closed much of the safety gap on every one without hurting capabilities — an early, concrete test of whether alignment research itself can be automated.",
+      "IncludeTopics": [
+        "alignment"
+      ],
+      "track": "websites",
+      "trackLabel": "Websites",
+      "tags": [
+        "alignment"
+      ],
+      "level": "Intermediate",
+      "timeLabel": "~5 min read"
     },
     {
       "Name": "Robert Miles AI Safety",
