@@ -1,5 +1,5 @@
 {
-  "count": 355,
+  "count": 358,
   "generatedFrom": "public/resources.js",
   "tracks": [
     {
@@ -54,7 +54,7 @@
       "key": "websites",
       "label": "Websites",
       "slug": "websites",
-      "count": 35
+      "count": 38
     },
     {
       "key": "youtube",
@@ -5653,6 +5653,53 @@
       ],
       "level": "Intermediate",
       "timeLabel": "~2.5 hr read"
+    },
+    {
+      "Name": "Understanding the Acceleration in AI Capabilities",
+      "Author": "Charles I. Jones, Anton Korinek et al. (Anthropic)",
+      "Link": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+      "Category": "websites",
+      "page_count": 4,
+      "Level": "Intermediate",
+      "Summary": "Economists model how AI systems automating AI research could roughly double the pace of frontier progress, putting better-than-even odds on AI vastly exceeding the best humans at most cognitive tasks by the end of 2028 absent deliberate pacing.",
+      "IncludeTopics": [
+        "forecasting"
+      ],
+      "track": "websites",
+      "trackLabel": "Websites",
+      "tags": [
+        "forecasting"
+      ],
+      "level": "Intermediate",
+      "timeLabel": "~5 min read"
+    },
+    {
+      "Name": "Building Strong Safety Evaluations",
+      "Author": "Anthropic",
+      "Link": "https://www.anthropic.com/research/building-strong-safety-evaluations",
+      "Category": "websites",
+      "page_count": 12,
+      "Level": "Intermediate",
+      "Summary": "A practical guide to designing, running, and reporting the safety evals that gate model deployment, showing how saturated single-turn benchmarks, uncalibrated graders, and unreported configuration differences can quietly turn a safety claim into noise.",
+      "track": "websites",
+      "trackLabel": "Websites",
+      "tags": [],
+      "level": "Intermediate",
+      "timeLabel": "~20 min read"
+    },
+    {
+      "Name": "The Political Economy of Multi-Agent Governance",
+      "Author": "Andrew Hall, Deep Ganguli et al. (Anthropic)",
+      "Link": "https://www.anthropic.com/research/multi-agent-governance",
+      "Category": "websites",
+      "page_count": 15,
+      "Level": "Intermediate",
+      "Summary": "Anthropic's Societal Impacts team documents tragedies of the commons, rule bloat, coordination failures, and information cascades emerging among real deployed AI agents, and tests which human institutional fixes actually keep agent collectives from failing together.",
+      "track": "websites",
+      "trackLabel": "Websites",
+      "tags": [],
+      "level": "Intermediate",
+      "timeLabel": "~25 min read"
     },
     {
       "Name": "Robert Miles AI Safety",
