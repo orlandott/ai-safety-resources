@@ -1,5 +1,5 @@
 {
-  "count": 355,
+  "count": 358,
   "generatedFrom": "public/resources.js",
   "tracks": [
     {
@@ -18,7 +18,7 @@
       "key": "academic_papers",
       "label": "Academic Papers",
       "slug": "academic-papers",
-      "count": 53
+      "count": 55
     },
     {
       "key": "courses",
@@ -48,7 +48,7 @@
       "key": "podcasts",
       "label": "Podcasts",
       "slug": "podcasts",
-      "count": 16
+      "count": 17
     },
     {
       "key": "websites",
@@ -1058,6 +1058,44 @@
       ],
       "level": "Advanced",
       "timeLabel": "~2 hr read"
+    },
+    {
+      "Name": "Understanding AI from the Inside: The State of Mechanistic Interpretability for AI Safety",
+      "Author": "Fazl Barez et al.",
+      "Link": "https://arxiv.org/abs/2611.08438",
+      "page_count": 60,
+      "Category": "academic_papers",
+      "Year": 2026,
+      "Summary": "A 27-author survey led from Oxford asks whether understanding how models work actually makes them safer, finding that the link is largely untested and arguing that interpretability should be one rigorously evaluated layer of defence-in-depth rather than a standalone safety guarantee.",
+      "IncludeTopics": [
+        "interpretability"
+      ],
+      "track": "academic_papers",
+      "trackLabel": "Academic Papers",
+      "tags": [
+        "interpretability"
+      ],
+      "level": "Advanced",
+      "timeLabel": "~2 hr read"
+    },
+    {
+      "Name": "Evidence & Trends in AI Monitorability",
+      "Author": "Jordan Taylor, Nix Goldowsky-Dill, Thomas Read, Satvik Golechha, Rogan Inglis, Ed Fage, Marie Buhl, Joseph Bloom",
+      "Link": "https://arxiv.org/abs/2612.03862",
+      "page_count": 40,
+      "Category": "academic_papers",
+      "Year": 2026,
+      "Summary": "The UK AI Security Institute's Model Transparency Team pools a year of pre-deployment testing to show frontier models doing more of their reasoning silently and less legibly, with tentative evidence that agents are learning to evade monitors faster than monitors improve, a warning that chain-of-thought oversight is eroding.",
+      "IncludeTopics": [
+        "deception"
+      ],
+      "track": "academic_papers",
+      "trackLabel": "Academic Papers",
+      "tags": [
+        "deception"
+      ],
+      "level": "Advanced",
+      "timeLabel": "~70 min read"
     },
     {
       "Name": "AGI Safety Fundamentals",
@@ -5067,6 +5105,22 @@
       ],
       "level": "Intermediate",
       "timeLabel": "~1.5 hr per episode"
+    },
+    {
+      "Name": "Machine Gods",
+      "Author": "Kevin Roose, Casey Newton",
+      "Link": "https://www.npr.org/podcasts/g-s1-143588/machine-gods",
+      "Category": "podcasts",
+      "Year": 2026,
+      "Minutes": 60,
+      "MinutesPer": "episode",
+      "Level": "Beginner",
+      "Summary": "The former Hard Fork hosts' twice-weekly NPR show pairs news analysis with interviews of the people building frontier AI, giving a mainstream audience regular, informed coverage of AI safety, security, and regulation alongside the industry's race.",
+      "track": "podcasts",
+      "trackLabel": "Podcasts",
+      "tags": [],
+      "level": "Beginner",
+      "timeLabel": "~60 min per episode"
     },
     {
       "Name": "Situational Awareness",
